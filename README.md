@@ -1,0 +1,1 @@
+# midamerica-college-or-seminary
